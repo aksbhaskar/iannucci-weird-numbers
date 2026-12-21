@@ -5,6 +5,7 @@ title: "Iannucci's conjecture on the excess of weird numbers"
 authors:
   - family-names: "Bhaskar"
     given-names: "Akshat"
+    orcid: "https://orcid.org/0009-0005-8948-9205"
 version: "1.0.0-rc.4"
 keywords:
   - weird numbers
@@ -17,5 +18,10 @@ preferred-citation:
   authors:
     - family-names: "Bhaskar"
       given-names: "Akshat"
+      orcid: "https://orcid.org/0009-0005-8948-9205"
+  doi: "10.5281/zenodo.25501048"
+  url: "https://doi.org/10.5281/zenodo.25501048"
+  publisher:
+    name: "Zenodo"
   year: 2026
-  notes: "Preprint dated 15 December 2026, revised 21 December 2026."
+  notes: "Preprint, version v1.0.0-rc.4"

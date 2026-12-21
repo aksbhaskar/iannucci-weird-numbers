@@ -1,6 +1,8 @@
 # Iannucci’s conjecture on the excess of weird numbers
 
-Akshat Bhaskar · 21 December 2026 · Preprint for review
+[Akshat Bhaskar](https://orcid.org/0009-0005-8948-9205) · 21 December 2026 · Preprint for review
+
+[![DOI: 10.5281/zenodo.25501048](https://zenodo.org/badge/DOI/10.5281/zenodo.25501048.svg)](https://doi.org/10.5281/zenodo.25501048) [BibTeX](Iannucci.bib) · [ORCID 0009-0005-8948-9205](https://orcid.org/0009-0005-8948-9205)
 
 **[Read the four-page paper](Iannucci.pdf)** · [LaTeX](Iannucci.tex) · [Lean statement](lean/ReadBack.lean#L11) · [Relation to prior work](PRIOR-WORK.md)
 
@@ -67,5 +69,22 @@ The PDF links to local files expect the folder structure of the extracted ZIP. S
 ## Review
 
 The [review checklist](REVIEW.md) suggests specific points to examine. References to earlier proofs, corrections and independent reproductions are welcome. These bounds leave the [infinitude of primitive weird numbers](https://lefttosolve.com/p/Erdos470.erdos_470.parts.ii) open.
+
+## Cite the preprint
+
+[Akshat Bhaskar](https://orcid.org/0009-0005-8948-9205) (2026). *Iannucci's conjecture on the excess of weird numbers*. Zenodo, v1.0.0-rc.4. [doi:10.5281/zenodo.25501048](https://doi.org/10.5281/zenodo.25501048)
+
+```bibtex
+@misc{bhaskar2026iannucci,
+  author    = {Bhaskar, Akshat},
+  title     = {Iannucci's conjecture on the excess of weird numbers},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  note      = {Preprint, version v1.0.0-rc.4},
+  doi       = {10.5281/zenodo.25501048},
+  url       = {https://doi.org/10.5281/zenodo.25501048}
+}
+```
 
 [Citation information](CITATION.cff) · [File hashes](SHA256SUMS)
