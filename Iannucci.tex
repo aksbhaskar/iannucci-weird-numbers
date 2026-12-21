@@ -1,0 +1,302 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{color}
+\definecolor{linkink}{rgb}{0.08,0.23,0.42}
+\usepackage[colorlinks=true,citecolor=linkink,linkcolor=black,urlcolor=linkink,filecolor=linkink]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\DeclareMathSizes{10.95}{10.95}{8}{6}
+\DeclareMathSizes{10}{10}{8}{6}
+\setlength{\emergencystretch}{1.5em}
+
+\title{Iannucci's conjecture on the excess of weird numbers}
+\author{Akshat Bhaskar}
+\date{December 15, 2026 (revised December 21, 2026)}
+\hypersetup{pdfauthor={Akshat Bhaskar},pdftitle={Iannucci's conjecture on the excess of weird numbers}}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(n=2^kpq\) be weird, where \(k\ge1\) and \(p<q\) are odd primes.
+Put \(M=2^{k+1}-1\) and \(a=\sigma(n)-2n\).
+We prove Iannucci's conjecture that \(M<a<(M+1)(M+2)/3\).
+If \(a\ge q\), we also prove \(a<pM^{2/3}<2M^{5/3}\).
+The proof uses estimates from Yu's work on \(\lfloor a/q\rfloor\).
+We give a self-contained argument and a 118-digit example with
+\(0.999999999<a/M^{5/3}<1\).
+\end{abstract}
+
+\section{Introduction}
+
+Write \(\sigma(n)\) for the sum of all positive divisors of \(n\).
+An integer \(n\) is \emph{weird} if its proper divisors sum to more than
+\(n\), but no subset of them sums to \(n\). Thus the excess
+\(a=\sigma(n)-2n\) is positive. Taking complements in the set of proper
+divisors shows that no subset sums to \(a\) either.
+
+Throughout, let \(k\ge1\), let \(p<q\) be odd primes, and set
+\[
+ n=2^kpq,\qquad M=2^{k+1}-1,\qquad a=\sigma(n)-2n.
+\]
+Iannucci \cite[eq.~(6)]{Iannucci} conjectured, on the evidence of his
+enumeration through \(k=14\), that every weird \(n\) of this form satisfies
+\begin{equation}\label{eq:conjecture}
+                 M<a<\frac{(M+1)(M+2)}{3}.
+\end{equation}
+
+\begin{theorem}\label{th:main}
+If \(n\) is weird, then \(M<a\) and \(3a<M(M+3)\).
+\end{theorem}
+
+Under our hypotheses Theorem~\ref{th:main} is equivalent to \eqref{eq:conjecture}. Indeed, the upper bounds on \(3a\) differ by two,
+\(M(M+3)\equiv2\pmod4\), and \(4\mid a\) by the identity
+\begin{equation}\label{eq:identity}
+ a=M(p+q+1)-pq=M(M+1)-(p-M)(q-M).
+\end{equation}
+
+\begin{theorem}\label{th:strong}
+If \(n\) is weird and \(a\ge q\), then
+\[
+                        a<pM^{2/3}<2M^{5/3}.
+\]
+\end{theorem}
+
+For \(M\ge216\), the bound in Theorem~\ref{th:strong} improves on
+\eqref{eq:conjecture} whenever \(a\ge q\).
+Example~\ref{ex:zero} shows why this hypothesis matters. A weird number is \emph{primitive} if none of its proper divisors
+is weird. Whether there are infinitely many such numbers remains open
+\cite[pp.~621--622]{BE}.
+
+Put \(J=\lfloor a/q\rfloor\). Yu \cite[Theorem~1]{Yu} proved
+\((J+1)(2J+3)\le M\). Following Yu \cite{Yu1,Yu},
+Section~\ref{sec:res} derives estimates for a progression of residues.
+Section~\ref{sec:proofs} uses them to bound \(a\) directly.
+
+\section{The residue progression}\label{sec:res}
+
+Suppose that \(n\) is weird. Binary expansion gives
+\begin{equation}\label{eq:avoid}
+              a\ne ip+jq+r\qquad(0\le i,j,r\le M,\quad i,j,r\in\mathbb Z).
+\end{equation}
+In fact the three lists \(2^\ell p,2^\ell q,2^\ell\), \(0\le\ell\le k\),
+are disjoint and consist of proper divisors. Taking \(i=j=0\) gives
+\(a>M\). If \(p\le M\), then \(a=Mp+(M-p)q+M\), a contradiction.
+With \(x=p-M\), equation~\eqref{eq:identity} now gives
+\(x^2<x(q-M)<M^2\). In particular,
+\begin{equation}\label{eq:basic}
+  2\le x<M,\qquad x\equiv0\pmod 2,\qquad p>2x,\qquad a+xq=M(p+1).
+\end{equation}
+
+For \(0\le j\le J\), the integer \(a-jq\) lies in \([0,Mp)\), since \(xq>M\).
+In particular \(j\le J<M\), and the quotient on division by \(p\)
+is less than \(M\). By \eqref{eq:avoid} the remainder exceeds \(M\).
+Equivalently, there are integers \(i_j,t_j\) such that
+\begin{equation}\label{eq:gaps}
+                a-jq=i_jp-t_j,\qquad 0<t_j<x .
+\end{equation}
+Conversely, if \(p>M\), \(0<a<pq\), and \eqref{eq:gaps} holds for
+all \(0\le j\le J\), then \(n\) is weird. A sum of proper divisors
+equal to \(a\) could use no multiple of \(pq\). It would have the form
+\(ip+jq+r\) in \eqref{eq:avoid}, forcing a remainder at most \(M\).
+
+Suppose from now on in this section that \(J\ge1\).
+The differences \(t_{j+1}-t_j\) are congruent to \(q\) modulo \(p\) and
+lie in \((-x,x)\). Since \(p>2x\), they are equal to a common integer
+\(u\ne0\). Put \(t=t_0\), \(i=i_0\), and write
+\[
+ q=Lp+u,\qquad d=|u|,\qquad D=M-Lx.
+\]
+We have \(L\ge1\), with \(L\ge2\) if \(u<0\). In particular
+\begin{equation}\label{eq:step}
+ t_j=t+ju,\qquad Jd\le x-2,\qquad
+ p=(L+1)x+D,\qquad a=pD+M-ux .
+\end{equation}
+Yu's quotient estimate \cite[eq.~(2)]{Yu1} follows by taking \(v=i-JL\). Indeed
+\[
+       0<vp=a-Jq+t_J<q+x<(L+1)p,
+\]
+so
+\begin{equation}\label{eq:v}
+       1\le v\le L,\qquad i\le L(J+1).
+\end{equation}
+
+\begin{lemma}[Estimates from Yu {\cite[pp.~2--3]{Yu}}]\label{lem:Yu}
+If \(D<0\), then \(2J^2p<x^2\) and \(x\ge4J^2+4\).
+If \(D\ge0\), then
+\begin{equation}\label{eq:Yu}
+       D\ge(L+1)J+1,\qquad d\ge\max\{L+1,J+2\}.
+\end{equation}
+If in addition \(L=1\), then \(d\ge2J+2\).
+\end{lemma}
+
+\begin{proof}
+If \(D<0\), positivity of \(a\) in \eqref{eq:step} forces \(u=-d\),
+and \(a\le(d-1)x\). Now \(L\ge2\), so
+\(J(2p-d)\le Jq\le(d-1)x\). Multiplying by \(J\), we find
+\[
+       2J^2p+Jx\le Jd(x+J)\le (x-2)(x+J).
+\]
+Thus \(4J^2x<2J^2p<x(x-2)\), so \(x\ge4J^2+4\) by parity.
+
+Let \(D\ge0\). From \(a=ip-t\) and \eqref{eq:step} we have
+\begin{equation}\label{eq:c}
+        t=(u+1)x-cp,\qquad c=D+1-i,\qquad D=LJ+v+c-1.
+\end{equation}
+For \(u>0\), the inequalities \(0<t\) and \(t_J<x\) give
+\[
+                 u(x+J)<cp<(u+1)x.
+\]
+Hence \(c\ge1\), and \(p\ge(L+1)x\) gives \(c(L+1)\le u\).
+It follows that \(p>(L+1)(x+J)\), proving the bound on \(D\).
+By \eqref{eq:c}, \(J+2\le v+c\le L+c\le c(L+1)\le u\).
+For \(L=1\) this yields \(c\ge J+1\) and \(u\ge2J+2\).
+
+For \(u=-d\), put \(b=-c\). The inequalities \(0<t_J\) and \(t<x\)
+give
+\[
+                 (d-1)(x+J)+J<bp<dx.
+\]
+Thus \(b\ge1\) and \(b(L+1)\le d-1\). Again \(p>(L+1)(x+J)\).
+Now \eqref{eq:c} gives \(L\ge v\ge J+b+2\), and
+\(d\ge b(L+1)+1\), as required.
+\end{proof}
+
+\section{Proofs of the two bounds}\label{sec:proofs}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+We already have \(M<a\). Suppose that \(3a\ge M(M+3)\).
+Since \(ax<(J+1)xq=(J+1)(M(p+1)-a)\) by \eqref{eq:basic},
+\[
+ M(M+3)(x+J+1)\le 3a(x+J+1)<3(J+1)M(p+1).
+\]
+Cancelling \(M\) and substituting \(p=M+x\), we obtain
+\begin{equation}\label{eq:ratio}
+                   (x-2J-2)M<3Jx.
+\end{equation}
+The case \(J=0\) contradicts \(x\ge2\). Dividing by \(M>x\) gives \(x<5J+2\).
+This excludes \(D<0\), by Lemma~\ref{lem:Yu} and
+\(4J^2+4\ge5J+2\).
+
+If \(L\ge2\), then \(M\ge2x\) and \eqref{eq:ratio} gives
+\(x<7J/2+2\). But \(x\ge Jd+2\ge J(J+2)+2\).
+This forces \(J=1\) and \(5\le x<11/2\), impossible for even \(x\).
+
+If \(L=1\), then \(2J(J+1)+2\le x<5J+2\), so \(J=1\) and \(x=6\).
+Now \(M=x+D\ge9\) by \eqref{eq:Yu}, whereas \eqref{eq:ratio} gives
+\(2M<18\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:strong}]
+Here \(J\ge1\), so
+\[
+             xq<Mp.
+\]
+Indeed, \((x+1)q\le M(p+1)\) and \(q>M\).
+If \(D<0\), Lemma~\ref{lem:Yu} implies
+\[
+   (J+1)^3\le8J^3<2J^2x,\qquad
+   (J+1)^3 M<2J^2px<x^3.
+\]
+Thus \(a<(J+1)q<(J+1)Mp/x<pM^{2/3}\).
+
+Suppose \(D\ge0\). Set \(r=J+1\). In view of
+\eqref{eq:v}, it suffices to prove \((Lr)^{3/2}<M\).
+Using \(M=Lx+D\), \(x\ge Jd+2\), and \eqref{eq:Yu}, we have
+\begin{equation}\label{eq:balance}
+       M\ge LJ\max\{L+1,J+2\}+2L+(L+1)J+1 .
+\end{equation}
+If \(L\le r\), the right hand side is at least \(Lr(r+1)+r\),
+which exceeds \(Lr^2\ge (Lr)^{3/2}\).
+If \(L\ge r\), we have \(M>L(JL+r)\). Since
+\[
+       2(JL+r)-r(L+r)=(J-1)(L-r)\ge0,
+\]
+the arithmetic--geometric mean inequality gives
+\(M>Lr(L+r)/2\ge(Lr)^{3/2}\).
+Thus \(a=ip-t<pM^{2/3}\) in both cases.
+Finally \(p=M+x<2M\).
+\end{proof}
+
+\section{Examples}
+
+\begin{example}\label{ex:zero}
+Take \(k=11\), \(p=4099\) and \(q=3368353\), both prime by trial
+division. Here \(M=4095\) and \(a=3316088=809p-3<q\).
+Since \(3<p-M=4\), condition~\eqref{eq:gaps} holds for the only
+index \(j=0\). Thus \(n\) is weird. Nevertheless \(a^3>8M^5\).
+\end{example}
+
+\begin{example}\label{ex:large}
+The two cases in \eqref{eq:balance} meet at \(L=J+1\).
+To obtain a prime pair close to this case, take \(L=J+1+h\) with
+\[
+   h=472,\qquad m=2^{39},\qquad k=116,\qquad M=m^3-1,
+\]
+and take the primes
+\begin{align*}
+ p&=m^3+m^2+1+h=166153499473416715567879539828720089,\\
+ q&=(m-1)p+m=91343852333181432387729999813313045655457889831 .
+\end{align*}
+Then \(n=2^{116}pq\) has 118 digits. To check weirdness without
+examining each residue separately, put
+\[
+ B=m-2-h,\quad i=(m-1)(B+1),\quad t=2m+1+mh.
+\]
+By substitution \(a=ip-t\), \(x=m^2+2+h\), and
+\[
+    a-jq=\bigl(i-j(m-1)\bigr)p-(t+jm).
+\]
+For \(0\le j\le B\), we have \(0<t+jm\le m^2+1<x\).
+At \(j=B\) the coefficient of \(p\) is \(m-1\), and at
+\(j=B+1\) it is zero. Thus \(J=B=549755813414\).
+As \(0<a<Mp<pq\), the converse to \eqref{eq:gaps} shows that \(n\) is weird.
+Direct integer comparison gives
+\[
+ (10^9-1)^3 M^5 < (10^9a)^3 < 10^{27}M^5,
+ \quad\Longrightarrow\quad 0.999999999<\frac a{M^{5/3}}<1.
+\]
+We do not know whether this ratio can tend to one as \(k\to\infty\).
+\end{example}
+
+\paragraph{Verification.}
+The accompanying files give the \href{./checks/example.txt}{decimal expansion of \(n\)},
+a \href{./checks/verify_example.py}{checker} and recursive \href{./checks/primes.json}{prime certificates}.
+For each \(P>2\) the certificate gives a factorization of \(P-1\) and an element
+of order \(P-1\) modulo \(P\). A composite \(P\) has fewer than \(P-1\) units.
+
+Both theorems and both examples have been checked in
+\href{./lean/README.md}{Lean 4}. The \href{./lean/ReadBack.lean}{formal statement}
+uses the divisor sum. The Lean proof of Theorem~\ref{th:main}
+deduces \(|u|\le4\) from \eqref{eq:ratio} and excludes each remaining step.
+
+For \(a\ge q\), see also the \href{./Refinement.pdf}{polynomial bound},
+\href{./Envelope.pdf}{second-order estimate} and \href{./Gaps.pdf}{exceptional exponents}.
+
+\begin{thebibliography}{9}
+\bibitem{BE}
+S.~J.~Benkoski and P.~Erd\H os,
+\href{https://old.renyi.hu/~p_erdos/1974-24.pdf}{On weird and pseudoperfect numbers},
+\emph{Math. Comp.} \textbf{28} (1974), 617--623.
+
+\bibitem{Iannucci}
+D.~E.~Iannucci,
+\href{https://arxiv.org/abs/1504.02761}{On primitive weird numbers of the form \(2^kpq\)},
+\emph{IOSR J. Math.} \textbf{11} (2015), no.~3, version III, 86--130.
+See \href{https://www.iosrjournals.org/iosr-jm/papers/Vol11-issue3/Version-3/K0113386130.pdf\#page=2}{p.~87}.
+
+\bibitem{Yu1} Y.~Yu,
+\href{https://doi.org/10.5281/zenodo.24706036}{An abundance bound for the infinitude problem for weird numbers of the form $2^kpq$ (OEIS A258882)}, 30 November 2026.
+
+\bibitem{Yu}
+Y.~Yu,
+\href{https://doi.org/10.5281/zenodo.24721868}{A quadratic excess bound for primitive weird numbers of the form \(2^kpq\) (OEIS A258882)},
+1 December 2026.
+\end{thebibliography}
+\end{document}

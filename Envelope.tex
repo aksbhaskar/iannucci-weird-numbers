@@ -1,0 +1,432 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{color}
+\definecolor{linkink}{rgb}{0.08,0.23,0.42}
+\usepackage[colorlinks=true,citecolor=linkink,linkcolor=black,urlcolor=linkink,filecolor=linkink]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\input{omslmsy.fd}
+\DeclareFontShape{OMS}{lmsy}{m}{n}{<->lmsy10}{}
+\DeclareMathSizes{14.4}{14.4}{10}{8}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+
+\title{A second-order bound for the excess of weird numbers}
+\author{Akshat Bhaskar}
+\date{December 21, 2026}
+\hypersetup{pdfauthor={Akshat Bhaskar},pdftitle={A second-order bound for the excess of weird numbers}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $N=2^kpq$ be weird, with $k\ge1$ and $p<q$ odd primes.
+Write $a=\sigma(N)-2N$ and $M=2^{k+1}-1$. When $a\ge q$, we prove
+$a<M^{5/3}-M^{4/3}$ for all sufficiently large $k$. We obtain a
+stronger polynomial bound in $(M+1)^{1/3}$ and exhibit two cases
+of equality. Every finite limit of the normalized deficit
+$((M+1)^{5/3}-a)/(M+1)^{4/3}$ as $k\to\infty$ is a positive odd integer.
+A short interval for divisors of six consecutive integers
+connects the problem to the Subspace Theorem. The argument gives no
+effective threshold. A separate computation verifies the polynomial
+bound through $k=10^8$.
+\end{abstract}
+
+\section{Introduction}
+
+An integer is \emph{weird} if its proper divisors sum to more than the
+integer but no subset of them sums to it. Write $\sigma$ for the sum of
+all positive divisors. Throughout, $N,k,p,q,a,M$ are as in the abstract,
+and we assume $a\ge q$. Put
+\[
+ n=k+1,\qquad T=2^{n/3},\qquad J=\lfloor a/q\rfloor,\qquad
+ F(T)=T^5-T^4-4T^3+2T^2-2T-4 .
+\]
+Iannucci \cite{I} conjectured a quadratic upper bound on $a$.
+The proofs in \cite{B,R} use estimates of Yu \cite{Yu1,Y} to obtain that
+bound and, for $J\ge1$, the estimate $a<M^{5/3}+\tfrac13 M^{4/3}$.
+Here the correction term changes sign.
+
+\begin{theorem}\label{main}
+If $a\ge q$, then $a\le F(T)$ for all sufficiently large $k$.
+More precisely, the following statements hold.
+\begin{enumerate}
+\item If $n=3m$ and $m\ge5$, then $a\le F(T)$. Equality holds exactly when
+\begin{equation}\label{pair}
+ p=T^3+T^2-T+1,\qquad q=Tp+T+1 .
+\end{equation}
+\item If $3\nmid n$, then for every $\varepsilon>0$ and all sufficiently
+large $k$ one has $a<T^5-T^{17/4-\varepsilon}$.
+\item For $1\le k\le10^8$ one has $a\le F(T)$ by a finite check together
+with part 1.
+\end{enumerate}
+\end{theorem}
+
+For $T>1$, convexity gives $M^{5/3}\ge T^5-\tfrac53 T^2$, and
+$M^{4/3}<T^4$. Hence $F(T)<M^{5/3}-M^{4/3}$.
+We do not know whether $a\le F(T)$ holds for every $k$. The assumption
+$a\ge q$ is essential. For instance, $k=11$, $p=4099$, $q=3368353$
+give a weird number with $2M^{5/3}<a=3316088<q$ \cite{B}.
+
+\newpage
+
+\section{The progression of remainders}
+
+We give the elementary reduction, including the estimates from
+\cite[pp.~2--3]{Y}. A sum of proper divisors equal to $a$ would leave
+a complementary sum equal to $N$. Consequently
+\[
+ a\ne ip+jq+z\qquad (0\le i,j,z\le M,\quad i,j,z\in\Z).
+\]
+Indeed, write the three coefficients in binary. The terms used belong
+to three disjoint families of proper divisors. In particular $a>M$.
+Expanding $\sigma(N)$ gives, with $x=p-M$,
+\begin{equation}\label{start}
+ a=Mp+(M-p)q+M,\qquad a+xq=M(p+1).
+\end{equation}
+Thus $p>M$, so $x\ge2$ is even. Also
+$x^2<x(q-M)=M(M+1)-a<M^2$, whence $x<M$ and $p>2x$.
+
+Since $a<Mp$, we have $J<M$. For $0\le j\le J$ the remainder of
+$a-jq$ modulo $p$ exceeds $M$, by the preceding exclusion. Write
+\[
+ a-jq=i_jp-t_j,\qquad 0<t_j<x.
+\]
+The successive differences $t_{j+1}-t_j$ are congruent to $q$ modulo
+$p$ and lie in $(-x,x)$. As $J\ge1$ and $p>2x$, there is one common
+nonzero step $u$. Set
+\[
+ q=Lp+u,\quad d=|u|,\quad r=J+1,\quad D=M-Lx,\quad t=t_0,\quad v=i_J.
+\]
+Here $L\ge1$, $i_j=i_0-jL$, and $0<vp=a-Jq+t_J<q+x<(L+1)p$.
+This gives Yu's inequalities \cite[eqs.~(1)--(2)]{Yu1} in our notation,
+\begin{equation}\label{basic}
+ Jd+2\le x,\qquad i_0=LJ+v,\qquad 1\le v\le L .
+\end{equation}
+
+If $D<0$, then $a=pD+M-ux\le(-u-1)x$, so $Ja<x^2$.
+As $a\ge q>M$, \eqref{start} gives $xq<Mp<2M^2$. Therefore
+$xa<2Jxq<4JM^2$. Multiplying gives $a^2<4xM^2<4M^3$.
+
+Suppose $D\ge0$. Put $c=D+1-i_0$, so that
+\[
+ t=(u+1)x-cp,\quad D=LJ+v+c-1,\quad p=(L+1)x+D .
+\]
+If $u>0$, the two endpoints give $u(x+J)<cp<(u+1)x$.
+Thus $c\ge1$, $u\ge c(L+1)$ and $p>(L+1)(x+J)$.
+If $u=-d$, then $(d-1)(x+J)+J<(-c)p<dx$. Now $-c\ge1$,
+$d\ge(-c)(L+1)+1$ and again $p>(L+1)(x+J)$. In either case
+$v+c\ge J+2$. This gives $d\ge J+2$ since in the positive case
+$u\ge c(L+1)\ge v+c$ and in the negative case $L\ge v\ge J+3$.
+In summary,
+\begin{equation}\label{step}
+ D\ge(L+1)J+1,\qquad d\ge\max(L+1,r+1),\qquad
+ a<i_0p\le Lrp\le M(L+1)r .
+\end{equation}
+The last inequality uses $Lx\le M$. In particular \eqref{basic}
+and \eqref{step} imply
+\begin{equation}\label{two}
+ Lr^2\le M,\qquad (r-1)(L+1)^2\le M .
+\end{equation}
+
+\newpage
+\section{A divisor near the cube root}
+
+\begin{lemma}\label{local}
+Suppose $T\ge32$ and $a\ge F(T)$. Then $D\ge0$. With
+$h=L-r$ and $b=L-v+1-c$ we have
+\begin{align}
+ T-2<L<T+2,\qquad & T^2-T-4<(L+1)r, \label{near}\\
+ 0\le b\le h\le5,\qquad & M+b=L(x+r). \label{shift}
+\end{align}
+\end{lemma}
+\begin{proof}
+Put $K=T^2-T-4$. Then $F(T)-MK=3T^2-3T-8>0$ and $K^2>8M$.
+By Section 2, $D\ge0$. Write $B=L+1$. We have $K<Br$. Hence
+\[
+ T-3<K^2/M<B^2/L=L+2+1/L\le L+3
+\]
+by \eqref{two}. Also $B^2\le M$ and $B(K-B)<M$. Thus $2B<K$.
+If $B\ge T+3$, monotonicity of $y(K-y)$ up to $K/2$ would give
+\[
+ M>(T+3)(T^2-2T-7)=T^3+T^2-13T-21>T^3 .
+\]
+It follows that $L<T+2$ and $r>K/(T+3)>T-4$.
+
+We have $L>T-6$. If $c\ge2$, then $d\ge2B$ and
+$M\ge Lx\ge 2LB(r-1)>T^3$, since all three factors $L,B,r-1$
+exceed $4T/5$. Thus $c\le1$. By $v+c\ge r+1$ and $v\le L$ we obtain
+$0\le b\le L-r<6$. The identity in \eqref{shift} follows from the
+formula for $D$. Finally $K<(L+1)L$ forces $L>T-2$.
+\end{proof}
+
+\subsection*{When the cube root is an integer}
+Suppose $n=3m$ and $T=2^m\ge32$. Write $K=T^2-T-4$.
+Assume $a\ge F(T)$ and put $j=L-T\in\{-1,0,1\}$. By \eqref{shift},
+$T+j$ divides $b-1-j^3$. The latter has absolute value at most $5$,
+so $b=j^3+1$. Thus
+\begin{equation}\label{cube}
+ x=T^2-(j+1)T+j^2-j+h .
+\end{equation}
+Since $x,T$ are even, so is $h$. By \eqref{near},
+$h\le2j+2$. Indeed $h\ge2j+3$ would give
+$(L+1)r\le(T+j+1)(T-j-3)<K$. Together with $b\le h$ this leaves
+$h=2j+2$ or $(j,h)=(1,2)$. The latter would give
+$x=T^2-2T+2<(r-1)(L+1)+2$, impossible by \eqref{basic} and \eqref{step}.
+
+In each remaining case $0<D<x$, as follows by inserting $h=2j+2$
+in \eqref{cube} and $D=Lr-b$. The values of $x-D$ for $j=-1,0,1$
+are $2T+1,T+3,9$, respectively. Since $b\le2$, $c$ is either $1$ or
+$-1$. If $c=-1$, then $t=(u+L+2)x+D$ forces $u=-L-2$,
+which makes $q$ even. So $c=1$ and $t=(u-L)x-D$ forces $u=L+1$.
+
+Now $q=Lp+L+1$ and $a=D(p+1)-x$. When $j=-1$ this gives
+$q=(T^2-T+1)(T^2+T-1)$, contradicting primality. When $j=1$,
+\[
+ a=T^5-T^4-9T^3+2T^2+4T-24<F(T).
+\]
+The case $j=0$ gives precisely \eqref{pair} and $a=F(T)$.
+
+\newpage
+\subsection*{Equality examples}
+Conversely let $T=2^m\ge8$. If both integers in \eqref{pair} are
+prime, then $a=F(T)$ and $N$ is weird. Indeed
+\[
+ a-jq=(T^2-2T-1-jT)p-\bigl(T+3+j(T+1)\bigr).
+\]
+For $0\le j\le T-3$ the coefficient of $p$ is positive and the
+parenthesis is between $1$ and $T^2-T=x-2$. At $j=T-2$ the expression
+is negative. Thus $J=T-3$ and every relevant remainder exceeds $M$.
+Since $a<pq$, a subset summing to $a$ could only use the three
+families in Section 2, which these remainders exclude. Taking complements
+proves the assertion and completes part 1 of Theorem~\ref{main}.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$k$ & $T$ & $p$ & $q$ & $a=F(T)$ \\
+\midrule
+8 & 8 & 569 & 4\,561 & 26\,732\\
+17 & 64 & 266\,177 & 17\,035\,393 & 1\,055\,924\,092\\
+\bottomrule
+\end{tabular}
+\end{center}
+For these examples primality may be verified by trial division. Both
+are also certified in \href{./lean/Equality.lean}{Lean}. They do not imply that \eqref{pair} produces
+infinitely many prime pairs.
+
+\section{Nonintegral cube roots}
+
+We use Schlickewei's $p$-adic Subspace Theorem
+\cite[p.~5, (2.2)]{E} over $\Q$. For each of the places $\infty$ and $2$
+choose $d$ independent linear forms in $d$ variables with algebraic
+coefficients. For $\eta>0$, the nonzero integer vectors $\mathbf z$ satisfying
+\[
+ \prod_{\nu\in\{\infty,2\}}\prod_{i=1}^d
+ |L_{i,\nu}(\mathbf z)|_\nu \ll \|\mathbf z\|_\infty^{-\eta}
+\]
+lie in finitely many proper rational subspaces. We use $|2|_2=1/2$.
+For integer vectors the height in \cite{E} is $\|\mathbf z\|_\infty$.
+For large height one may absorb the implied constant by replacing
+$\eta$ with $\eta/2$.
+
+\begin{lemma}\label{avoid}
+Fix $0<\theta<1/4$ and a constant $C>0$. For $3\nmid n$ there
+are only finitely many $n$ for which some integers $L>0,b$ satisfy
+\[
+ |L-T|+|b|\le C T^\theta,\qquad L\mid 2^n-1+b.
+\]
+\end{lemma}
+\begin{proof}
+Fix $s=1$ or $2$ and write $n=3m+s$, $X=2^m$, $\alpha=2^{s/3}$,
+so $T=\alpha X$. Put $\delta=T-L$ and $w=(T^3-1+b)/L-L^2$.
+Expanding the cube gives
+\begin{equation}\label{cancel}
+ w+3\alpha XL-3\alpha^2X^2=\frac{\delta^3+b-1}{L}.
+\end{equation}
+
+\newpage
+Apply the theorem to $\mathbf z=(X^2,XL,w)$, using the coordinate
+forms at $2$ and the forms
+\[
+ U,\qquad V-\alpha U,\qquad W+3\alpha V-3\alpha^2U
+\]
+at infinity. Their determinant is $1$. The three real factors are
+$X^2$, $O(X^{1+\theta})$ and $O(X^{3\theta-1})$ by \eqref{cancel}.
+The $2$-adic product is at most $X^{-3}$. Thus the full product is
+$O(X^{4\theta-1})$, a negative power of the height
+$\|\mathbf z\|_\infty\asymp X^2$.
+
+If there were infinitely many such indices, a fixed rational
+relation $A X^2+B XL+C' w=0$ with coefficients not all zero
+would hold infinitely often. Divide by $X^2$ and take limits.
+Since $w=O(X^{1+\theta})$, this gives $A+B\alpha=0$. The irrationality
+of $\alpha$ forces $A=B=0$, hence $w=0$ along the subsequence.
+
+Now $L^3=T^3+b-1$, so $|L-\alpha X|\ll X^{\theta-2}$.
+Apply the theorem again to $(X,L)$ with real forms $U,V-\alpha U$
+and coordinate forms at $2$. Their product is $O(X^{\theta-2})$.
+A rational line containing infinitely many such points would give
+a rational limit for $L/X$, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}, part 2]
+It suffices to take $0<\varepsilon<1/4$. Set $\theta=1/4-\varepsilon$
+and $H=T^\theta$. Suppose $a\ge T^5-HT^4$. Then $a>M K$ with
+$K=T^2-HT$ for large $T$. As in Lemma~\ref{local}, $D\ge0$ and
+\[
+ L+3>K^2/M\ge T-2H,\quad B=L+1,\quad B^2\le M,\quad B(K-B)<M .
+\]
+Since $B<K/2$, we have $B<T+3H$ for all sufficiently large $T$.
+Indeed $(T+3H)(K-T-3H)=T^3+(2H-1)T^2-O(H^2 T)>T^3$.
+Also $r>K/(T+3H)\ge T-4H$. Thus $L,B,r$ are bounded below
+by $T-O(H)$. As before $c\ge2$ is impossible. Hence \eqref{shift}
+holds with $0\le b\le L-r=O(H)$ in place of the constant $5$.
+Lemma~\ref{avoid} excludes all sufficiently large noncube indices.
+\end{proof}
+
+\section{Limit points of the normalized deficit}\label{sec:limits}
+
+The same argument describes the examples for which the second term matters.
+Set $\lambda=(T^5-a)/T^4$.
+
+\begin{theorem}\label{limits}
+Every finite limit of $\lambda$ along a sequence with $k\to\infty$
+is a positive odd integer. More precisely, if $\lambda$ stays bounded,
+then eventually $T=2^m$ is integral and the examples belong to finitely
+many families of the form
+\begin{align}
+ L&=T+j,\quad r=L-h,\quad b=j^3+1,\quad D=Lr-b,\label{fam}\\
+ x&=T^2-(j+1)T+j^2-j+h,\quad p=M+x,\quad q=Lp+L+1.\notag
+\end{align}
+Here $j\ge-1$ and $h\ge\max(j^3+1,3j+1)$ are integers with $h$ even.
+Conversely, for integral $T$ and such $j,h$, the formulas give a weird
+number with $J=r-1$ and $a=D(p+1)-x$ whenever $r\ge2$ and $p,q$ are prime.
+\end{theorem}
+
+\begin{proof}
+Take a constant $H\ge1$ with $\lambda\le H$. Part 2 of
+Theorem~\ref{main} excludes nonintegral $T$ for large $k$. Repeating
+the argument of that part with this fixed $H$ gives $L,r=T+O_H(1)$
+and $0\le b\le h=L-r=O_H(1)$. Thus $j=L-T$ is bounded. Since
+$L\mid b-1-j^3$, eventually $b=j^3+1$, so $j\ge-1$.
+Division in \eqref{shift} again gives \eqref{cube}, and $h$ is even.
+
+\newpage
+Here $x,D=T^2+O_H(T)$ and $d=T+O_H(1)$ by \eqref{basic} and
+\eqref{step}. The estimates preceding \eqref{step} give
+$d\ge |c|(L+1)$, so $|c|=1$ for large $T$.
+If $c=-1$ then $u<0$ and $Jd<t<x$, hence $t/x\to1$ on any
+such subsequence. But $t/x=u+L+2+D/x$, so the integer $u+L+2$
+would be zero eventually, making $q$ even. Thus $c=1$ and $u>0$.
+Now $0<t<x-Jd=O_H(T)$, and $t/x=u-L-D/x$ forces $u=L+1$.
+It follows that
+\begin{equation}\label{constant}
+ 0<t=x-D=(h-3j-1)T+h(j+1)+j^3-j+1 .
+\end{equation}
+Boundedness of $j,h$ implies $h\ge3j+1$ for large $T$.
+Expanding $a=D(p+1)-x$ proves
+\[
+            \lambda=h-2j-1+O_H(T^{-1}).
+\]
+The integer on the right is odd. It is positive for $j=-1$ and at
+least $j$ otherwise. Since there are finitely many pairs $(j,h)$,
+every finite limit must be one of these positive odd integers.
+
+Conversely \eqref{fam} gives $M=Lx+D$, and the right side of
+\eqref{constant} is positive for every allowed $j,h$.
+Also $D-(r-1)(L+1)=h+1-b\ge1$. Thus $0<D<x$ and
+\[
+ a-iq=(D-iL)p-\bigl(x-D+i(L+1)\bigr).
+\]
+For $0\le i<r$ the coefficient of $p$ is positive, and the
+parenthesis belongs to $[1,x-1]$. At $i=r$ the right side is negative.
+Since $a<pq$, the complement argument in Section 2 proves weirdness.
+\end{proof}
+
+For instance, $(j,h)=(0,2)$ gives \eqref{pair}.
+Taking $(j,h)=(-1,472)$ and $T=2^{39}$ recovers the
+\href{./checks/example.txt}{118-digit example} in \cite{B}. The theorem
+makes no assertion that any one family supplies infinitely many prime pairs.
+
+\section{The finite calculation}
+
+For $T\ge32$ and $3\nmid n$, write $R=\lfloor T\rfloor$ and $L=R+j$.
+Lemma~\ref{local} leaves just $j=-1,0,1,2$ and $0\le b\le5$.
+Testing $L\mid 2^n-1+b$ through $k=10^8$ gives exactly
+\[
+ (n,j,b)=(17,-1,4),\qquad(28,0,0).
+\]
+For $n=17$, $L=49$ and $r\le45$, so $(L+1)r\le2250$ whereas
+$T>50$. For $n=28$ we have $L=645$ and $T>645+1/16$ by cubing.
+Thus \eqref{near} forces $r\ge644$. Since $x+r=416\,179$ and $x$
+is even, $r=645$. But now $x=415\,534<r^2+1$, violating
+\eqref{basic} and \eqref{step}.
+
+\newpage
+\subsection*{Testing four offsets at a time}
+
+Here are details of the \href{./checks/check_shifts.py}{calculation} in part 3.
+For $\delta=T-L$ one has the identity
+\begin{equation}\label{binary}
+ \frac{2(T^3+b-1)}{L}
+   =3T^2-L^2+3\delta^2+\frac{2(\delta^3+b-1)}{L}.
+\end{equation}
+For $n\ge123$ put $Q=2^{40}$, $E=\lfloor Q\{T\}\rfloor$ and
+$G=\lfloor Q\{T^2\}\rfloor$, where braces denote fractional parts.
+Then $L\ge Q$ and $|\delta|\le2$. Replacing $\delta$ by $E/Q-j$
+changes $3\delta^2$ by at most $12/Q$. Replacing $\{T^2\}$ by $G/Q$
+costs at most $3/Q$ after multiplication by $3$. The last term in
+\eqref{binary} is at most $24/Q$ in absolute value. If $L\mid M+b$,
+the left side is integral, so
+\[
+ \operatorname{dist}\left(\frac{3(GQ+(E-jQ)^2)}{Q^2},\Z\right)
+ \le 40/Q .
+\]
+This single test works for all six shifts $b$.
+
+For $n=3m+s$ with $s=1,2$, the needed digits of $T$ and $T^2$ come
+from $2^{s/3}$ and $2^{(3-s)/3}$, shifted left by $m$ and $2m+s-1$
+bits respectively. For each constant $2^{i/3}$, a single integer $A$
+gives $P$ certified fractional bits by checking
+$A^3<2^{3P+i}<(A+1)^3$. No offset passed the test at $n\ge123$
+in the stated range. Direct division handled $15\le n<123$.
+Both the \href{./checks/shifts.txt}{40-bit calculation} and a
+\href{./checks/crosscheck.txt}{32-bit check} covered $266\,666\,632$ pairs $(n,j)$.
+
+For $1\le k\le13$ the \href{./checks/check_small.py}{direct search} uses
+$M<p<2M$, $q\le M(p+1)/(x+1)$ and \eqref{basic}. It checks
+primality by trial division and tests the remainders in Section~2.
+To compare $F(T)$ with $a$ exactly, set $Y=2^n$, $P=Y+2$,
+$A=a+4(Y+1)$. The sign of $P(T^2-T)-A$ is the sign of
+$P^3(Y^2-Y)-A^3-3P^2YA$, as the other two cube roots of $Y$
+give conjugate factors with positive product. The only pair at or above the bound in this range is the
+first row of the table. This completes the finite check.
+
+\paragraph{Verification.}
+The \href{./lean/Near.lean}{localization},
+\href{./lean/Cube.lean}{cube bound},
+\href{./lean/Extremizers.lean}{converse},
+\href{./lean/Equality.lean}{two examples}, \href{./lean/Survivors.lean}{two exclusions} and
+\href{./lean/ShiftedTest.lean}{digit inequalities} have Lean proofs.
+The \href{./lean/Offsets.lean}{construction} proves weirdness
+from the sufficient inequalities in Theorem~\ref{limits}. The Subspace Theorem, the limit argument
+and the searches are outside Lean.
+
+\begin{thebibliography}{9}
+\bibitem{B} A.~Bhaskar, \href{./Iannucci.pdf}{Iannucci's conjecture on the excess of weird numbers}, 2026.
+\bibitem{R} A.~Bhaskar, \href{./Refinement.pdf}{A sharper bound on the excess of weird numbers}, 2026.
+\bibitem{E} J.-H.~Evertse, \href{https://arxiv.org/abs/1008.2268}{On the quantitative Subspace Theorem}, arXiv:1008.2268, 2010.
+\bibitem{I} D.~E.~Iannucci, \href{https://arxiv.org/abs/1504.02761}{On primitive weird numbers of the form $2^kpq$},
+\emph{IOSR J. Math.} \textbf{11} (2015), no.~3, version III, 86--130.
+\bibitem{Yu1} Y.~Yu,
+\href{https://doi.org/10.5281/zenodo.24706036}{An abundance bound for the infinitude problem for weird numbers of the form $2^kpq$ (OEIS A258882)}, 30 November 2026.
+\bibitem{Y} Y.~Yu, \href{https://doi.org/10.5281/zenodo.24721868}{A quadratic excess bound for primitive weird numbers of the form $2^kpq$ (OEIS A258882)}, 1 December 2026.
+\end{thebibliography}
+\end{document}

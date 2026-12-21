@@ -1,0 +1,12 @@
+Python 3.12.16 with gmpy2 2.3.2, GMP 6.3.0
+k from 1 through 10000 inclusive. Bits per fractional part: 8
+root 1, SHA-256 of 835 bytes: fa2170ea3eaabca9b7d06f5e3899f8b367d89892e5d53d9b6c78ec13613260b4
+root 2, SHA-256 of 835 bytes: 5234aee7a791de973b8aafa61adf86967db350cd7eeaea28c010773ee578437b
+Cube indices excluded: 3333
+Small noncube indices checked directly: 15
+Noncube indices screened by the digit test: 6652
+Digit test survivors, all checked directly: 286
+Direct checks including the comparison range: 6667
+Comparison through k=10000: 6667 pairs of digit blocks checked, 1143 inside the necessary interval.
+Noncube indices with floor(2^(n/3)) >= 2 dividing 2^n-1: 1
+PASS. No exponent meets the necessary interval and divisibility conditions.

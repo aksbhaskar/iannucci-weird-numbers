@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the relevant manuscript and this version of the verification files."
+type: software
+title: "Iannucci's conjecture on the excess of weird numbers"
+authors:
+  - family-names: "Bhaskar"
+    given-names: "Akshat"
+version: "1.0.0-rc.4"
+keywords:
+  - weird numbers
+  - divisor sums
+  - Lean 4
+abstract: "An elementary proof of Iannucci's conjecture, conditional bounds for the excess, and a certified 118-digit example. Includes the LaTeX sources, Lean proofs and integer checks."
+preferred-citation:
+  type: unpublished
+  title: "Iannucci's conjecture on the excess of weird numbers"
+  authors:
+    - family-names: "Bhaskar"
+      given-names: "Akshat"
+  year: 2026
+  notes: "Preprint dated 15 December 2026, revised 21 December 2026."

@@ -1,0 +1,14 @@
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+AGENTS.md
+.Codex/
+.codex/
+settings.local.json

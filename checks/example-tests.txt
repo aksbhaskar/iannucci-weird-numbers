@@ -1,0 +1,14 @@
+test_bad_root (__main__.ExampleChecks.test_bad_root) ... ok
+test_cube_root_boundaries (__main__.ExampleChecks.test_cube_root_boundaries) ... ok
+test_inadequate_order (__main__.ExampleChecks.test_inadequate_order) ... ok
+test_incomplete_factorization (__main__.ExampleChecks.test_incomplete_factorization) ... ok
+test_large_example (__main__.ExampleChecks.test_large_example) ... ok
+test_missing_subcertificate (__main__.ExampleChecks.test_missing_subcertificate) ... ok
+test_small_example (__main__.ExampleChecks.test_small_example)
+With a < q, only the remainder for j=0 is relevant. ... ok
+test_window_transcript (__main__.ExampleChecks.test_window_transcript) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.959s
+
+OK

@@ -1,0 +1,190 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{color}
+\definecolor{linkink}{rgb}{0.08,0.23,0.42}
+\usepackage[colorlinks=true,citecolor=linkink,linkcolor=black,urlcolor=linkink,filecolor=linkink]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\input{omslmsy.fd}
+\DeclareFontShape{OMS}{lmsy}{m}{n}{<->lmsy10}{}
+\DeclareMathSizes{14.4}{14.4}{10}{8}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+
+\title{Exceptional exponents in a bound for weird numbers}
+\author{Akshat Bhaskar}
+\date{December 21, 2026}
+\hypersetup{pdfauthor={Akshat Bhaskar},pdftitle={Exceptional exponents in a bound for weird numbers}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A failure of the bound $a<M^{5/3}$ for a weird number $2^kpq$ with
+$a\ge q$ forces $2^{k+1}=r^3+rw+1$ for integers $2\le r\le w\le2r$.
+We give an elementary gap between such exponents and use the quantitative
+Subspace Theorem to bound their total number. The resulting bound counts
+possible exceptions but gives no upper bound on their locations.
+\end{abstract}
+
+\section{The integer condition}
+
+Let $N=2^kpq$ be weird, with $k\ge1$ and odd primes $p<q$.
+Thus $N$ is abundant and is not a sum of distinct proper divisors.
+Set $n=k+1$, $M=2^n-1$ and $a=\sigma(N)-2N$, where $\sigma$ sums all
+positive divisors. In this note $a\ge q$. By \cite[Theorem~1]{R},
+if $a^3\ge M^5$ then $r=\lfloor a/q\rfloor+1\ge2$ and
+\begin{equation}\label{necessary}
+ r^3+r^2+r\le M,\quad M^2<(r(r+1))^3,\quad
+ M=r(p-M+r),\quad q=rp+r+1 .
+\end{equation}
+Since $M<r(r+1)^2$, taking $w=M/r-r^2$ gives the condition
+\begin{equation}\label{candidate}
+ 2^n=r^3+rw+1,\qquad r,w\in\Z,\qquad 2\le r\le w\le2r.
+\end{equation}
+Call a positive integer $n$ satisfying \eqref{candidate} a
+\emph{candidate}. Necessarily $r$ is odd and $w$ is even. Also
+\begin{equation}\label{width}
+ 0<2^{n/3}-r<2/3 ,
+\end{equation}
+by cubing the endpoints. In particular $3\nmid n$, the integer $r$
+is unique and \eqref{necessary} permits at most one pair $p,q$.
+
+\begin{theorem}\label{result}
+If $n<m<\ell$ are candidates in the same residue class modulo $3$, then
+\[
+                      3n+3<2\ell .
+\]
+There are fewer than $10^{20}$ candidates in total.
+\end{theorem}
+The gap is elementary. For instance, there can be at most four candidates
+in any interval $[Y,3Y/2]$ with $Y>0$. The count uses the quantitative Subspace Theorem.
+The stronger asymptotic estimate in \cite{E} also gives no effective cutoff.
+
+\newpage
+
+\section{Three points in one residue class}
+
+Write $n=3i+s$ with $s=1$ or $2$, $X=2^i$ and $\alpha=2^{s/3}$.
+Associate to a candidate the point
+\[
+                  (X^2,Xr,w)\in\Z^3 .
+\]
+Writing $\delta=\alpha X-r$, we have the error identity
+\begin{equation}\label{err}
+ E_r=w+3\alpha Xr-3\alpha^2X^2=(\delta^3-1)/r,
+ \qquad -1/r<E_r<0 .
+\end{equation}
+
+Let $n<m<\ell$ be as in Theorem~\ref{result}, with pairs
+$(r,w),(u,y),(v,z)$. Set
+\[
+ B=2^{(m-n)/3},\qquad D=2^{(\ell-m)/3},\qquad C=BD,
+ \qquad c=u-Br,\quad d=v-Cr,\quad e=v-Du .
+\]
+The three differences $c,d,e$ are odd. The floor property in \eqref{width}
+makes them positive, and gives $3c<2B$, $3d<2C$, $3e<2D$.
+In fact $B,D\ge4$. If $B=2$ then $c=1$, so
+\[
+ uy=8rw-12r^2-6r+6\le4r^2-6r+6<(2r+1)^2,
+\]
+contrary to $y\ge u$. The same argument excludes $D=2$.
+
+\begin{lemma}\label{plane}
+No rational plane through the origin contains the points of three
+candidates in a single residue class.
+\end{lemma}
+\begin{proof}
+The determinant with the three points as rows is $BX^3\Lambda$, where
+\[
+ \Lambda=Dd(B^2w-y)-c(C^2w-z).
+\]
+Indeed, subtract $B^2$ and $C^2$ times the first row from the second and
+third rows respectively. If $\Lambda=0$, then $D\mid cz$ and hence
+$D\mid z$, since $c$ is odd. By \eqref{candidate} this implies
+$D\mid v^3+1$. As $v^2-v+1$ is odd, $D\mid v+1$ and therefore
+$D\mid e+1$. This contradicts $0<e+1<2D/3+1<D$.
+\end{proof}
+
+\begin{proof}[Proof of the gap]
+The integer $\Lambda$ is even since $w,y,z$ are even. By the lemma,
+$|\Lambda|\ge2$. Substitution of \eqref{err} at $X,BX,CX$ gives
+\[
+              \Lambda=DB^2e E_r-Dd E_u+c E_v .
+\]
+Here $u>Br$, $v>Cr$. Consequently
+\[
+ -\frac{2C^2}{3r}-\frac{B}{Cr}<\Lambda<
+ \frac{DC}{Br},\qquad |\Lambda|<\frac{C^2}{r}.
+\]
+The last bound uses $C=BD$ and $B,D\ge4$. Thus $2r<C^2$ and
+$r+1\le C^2/2$. Cubing gives
+$2^n<(r+1)^3\le C^6/8=2^{2(\ell-n)-3}$, as claimed.
+\end{proof}
+
+\newpage
+\section{The number of possible exceptions}
+
+Fix $s$ as above. We apply Evertse's formulation of the quantitative
+Subspace Theorem \cite[Theorem~2.1 and (2.3)--(2.4)]{Q} over $\Q$
+at the places $\infty,2$. The dimension is three. We may restrict
+attention to $i\ge100$. Write $\mathbf z=(X^2,Xr,w)$. Its height in
+that theorem is $H=Xr$ since $X\le r<2X$ and $w\le2r$.
+
+We use the following forms and exponents $\gamma$, with
+$|L(\mathbf z)|_\nu\le H^\gamma$.
+\[
+\begin{array}{ccccccc}
+ \toprule
+ \nu & L_1 & L_2 & L_3 & \gamma_1 & \gamma_2 & \gamma_3\\
+ \midrule
+ \infty & U & V-\alpha U & W+3\alpha V-3\alpha^2U
+   & 1 & 1/2 & -1/2 \\
+ 2 & U & V & W & -199/200 & -99/200 & 0 \\
+ \bottomrule
+\end{array}
+\]
+Indeed the real factors are at most $X^2,X,1/r$ by
+\eqref{width} and \eqref{err}. At $2$ they are at most $X^{-2},X^{-1},1$,
+respectively. Use $H<2X^2$ and $H^{1/200}\ge2$.
+
+Both determinants are $1$. The two local constants can therefore be
+taken equal to $1$. The row maxima are $1$ and $0$.
+The six exponents sum to $-\eta=-49/100$. There are at most $R=5$ distinct
+forms. Their coefficients are algebraic integers of degree at most
+$D_0=3$ and absolute multiplicative height at most $8$, by bounding
+all conjugates. Finally $H\ge2^{200}>\max(8,3^{6/\eta})$.
+
+The theorem covers these points by at most
+\[
+ 10^9\,2^6\,3^{14}\eta^{-3}
+ \log(3\eta^{-1}R D_0)\log(\eta^{-1}\log(3R D_0))
+ < 2.45\cdot10^{19}
+\]
+proper rational subspaces. The two natural logarithms are
+less than $4.53$ and $2.06$. Each subspace lies in a
+plane through zero, so Lemma~\ref{plane} gives at most two candidates
+per subspace. There are two residues and fewer than $300$ small indices.
+Thus the total is less than $4\cdot2.45\cdot10^{19}+300<10^{20}$. \hfill$\square$
+
+\paragraph{Checks.}
+The \href{./lean/Planes.lean}{plane argument} and
+\href{./lean/Spacing.lean}{gap} have Lean proofs. Lean also verifies
+the implication from a finite plane cover. The quantitative theorem
+and its application here are used in the written proof only.
+A \href{./checks/digits.txt}{40-bit calculation} and a
+\href{./checks/recheck.txt}{32-bit check} exclude \eqref{candidate} through $k=10^8$.
+See the \href{./checks/README.md}{arithmetic details}.
+
+\begin{thebibliography}{9}
+\bibitem{R} A.~Bhaskar, \href{./Refinement.pdf}{A sharper bound on the excess of weird numbers}, 2026.
+\bibitem{E} A.~Bhaskar, \href{./Envelope.pdf}{A second-order bound for the excess of weird numbers}, 2026.
+\bibitem{Q} J.-H.~Evertse, \href{https://arxiv.org/abs/1008.2268}{On the quantitative Subspace Theorem},
+arXiv:1008.2268, 2010, pp.~5--7.
+\end{thebibliography}
+\end{document}

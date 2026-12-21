@@ -1,0 +1,5 @@
+Exponents k from 1 through 10000
+Unique cube root checked for each exponent: 10000
+Inside the necessary interval: 1143
+Inside the interval with r dividing M: 0
+PASS. No candidate meets all three necessary conditions.

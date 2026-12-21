@@ -1,0 +1,221 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{color}
+\definecolor{linkink}{rgb}{0.08,0.23,0.42}
+\usepackage[colorlinks=true,citecolor=linkink,linkcolor=black,urlcolor=linkink,filecolor=linkink]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\input{omslmsy.fd}
+\DeclareFontShape{OMS}{lmsy}{m}{n}{<->lmsy10}{}
+\DeclareMathSizes{14.4}{14.4}{10}{8}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\setlength{\emergencystretch}{1.5em}
+
+\title{A sharper bound on the excess of weird numbers}
+\author{Akshat Bhaskar}
+\date{December 15, 2026 (revised December 21, 2026)}
+\hypersetup{pdfauthor={Akshat Bhaskar},pdftitle={A sharper bound on the excess of weird numbers}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $n=2^kpq$ be weird, where $k\ge1$ and $p<q$ are odd primes.
+Write $M=2^{k+1}-1$ and $a=\sigma(n)-2n$. If $a\ge q$, then
+$a^3<M^5+aM^3$, so $a<M^{5/3}+\tfrac13 M^{4/3}$.
+In this range we prove $a<M^{5/3}$ whenever $3\mid k+1$.
+For any other $k$ we show that at most one pair $(p,q)$ can violate
+this last inequality and give a divisibility test for that pair.
+\end{abstract}
+
+\section{The bound}
+
+A positive integer is weird if its proper divisors sum to more than the
+integer, but no subset of them sums to it. Let $\sigma$ denote the sum
+of all positive divisors. Keep the notation of the abstract and put
+$J=\lfloor a/q\rfloor$. Yu \cite{Yu} proved $(J+1)(2J+3)\le M$.
+In \cite{B} we use estimates from Yu's proof to show that
+$a<pM^{2/3}<2M^{5/3}$ for $J\ge1$. We sharpen the estimate in $M$ alone.
+
+\begin{theorem}\label{main}
+Suppose $n$ is weird and $a\ge q$. Then
+\begin{equation}\label{pol}
+ a^3<M^5+aM^3,\qquad a<M^{5/3}+\tfrac13 M^{4/3}.
+\end{equation}
+If $a^3\ge M^5$, the integer $r=J+1$ satisfies
+\begin{align}
+ r^3+r^2+r&\le M,\qquad M^2<\bigl(r(r+1)\bigr)^3, \label{window}\\
+ M&=r(p-M+r),\qquad q=rp+r+1. \label{parameters}
+\end{align}
+\end{theorem}
+
+If $a^3\ge M^5$, then $r^3<M+1<(r+1)^3$, since $M^2<(r(r+1))^3$ gives
+$M<r(r+1)^2$. This is impossible when $3\mid k+1$, since $M+1$ is then a cube.
+
+\begin{corollary}\label{cubeindex}
+If $n$ is weird, $a\ge q$ and $3\mid k+1$, then $a<M^{5/3}$.
+\end{corollary}
+
+At $k=116$ the 118-digit example in \cite[Example~4.2]{B} gives
+$0.999999999<a/M^{5/3}<1$. The condition $a\ge q$ matters. At $k=11$,
+$p=4099$, $q=3368353$, we have $2M^{5/3}<a<q$ \cite[Example~4.1]{B}.
+
+For fixed $k$ at most one pair with $a\ge q$ can have $a\ge M^{5/3}$.
+Indeed \eqref{window} gives $r=\lfloor\sqrt[3]M\rfloor$. Then
+\eqref{parameters} requires $r\mid M$ and determines $p$ and $q$.
+
+\paragraph{A converse for weirdness.}
+Let $r\ge2$, $x>r^2$ be integers with $M=r(x+r)$.
+If $p=M+x$ and $q=rp+r+1$ are prime, then $n$ is weird.
+Put $t=x-r^2$. Direct substitution gives
+\[
+ a-jq=r(r-j)p-\bigl(t+j(r+1)\bigr).
+\]
+For $0\le j<r$ the parenthesis lies in $[1,x-1]$, and at $j=r$
+the expression is negative. Thus $J=r-1$. Since $0<a<pq$, a sum of
+proper divisors equal to $a$ would have the form $ip+jq+z$, with
+$0\le z\le M$. But each remainder of $a-jq$ exceeds $M$. Taking
+complements proves the claim.
+
+\newpage
+
+\section{Two estimates for the step}
+
+Set $x=p-M$. As in \cite[Section~2]{B}, we have
+\begin{equation}\label{start}
+ a+xq=M(p+1),\qquad 2\le x<M,\qquad p>2x.
+\end{equation}
+Indeed, a subset of the proper divisors summing to $a$
+would have a complement summing to $n$. In particular,
+$a\ne ip+jq+z$ for $0\le i,j,z\le M$, by taking binary expansions of the three coefficients. The divisors used are powers of two, or such powers multiplied by one of the primes. Thus
+$a>M$ and $p>M$, since $a=Mp+(M-p)q+M$.
+Now $x$ is even, and $x^2<x(q-M)=M(M+1)-a<M^2$.
+
+For $0\le j\le J$, we have $0\le a-jq<Mp$, so $J<M$.
+The remainder of $a-jq$ modulo $p$ is greater than $M$ by the same
+subset argument. Write $a-jq=i_jp-t_j$, with $0<t_j<x$.
+The successive differences of the $t_j$ exist since $J\ge1$. They are congruent to $q$ modulo
+$p$ and lie in $(-x,x)$. Thus they all equal the same nonzero $u$.
+Write
+\[
+ q=Lp+u,\qquad d=|u|,\qquad D=M-Lx,\qquad t=t_0,\qquad v=i_J .
+\]
+Here $L\ge1$ and $L\ge2$ if $u<0$. As in Yu \cite[eqs.~(1)--(2)]{Yu1},
+\begin{equation}\label{gap}
+ Jd+2\le x,\qquad i_0=LJ+v,\qquad 1\le v\le L .
+\end{equation}
+The first inequality follows since all of $t_0,\ldots,t_J$ lie between $1$ and $x-1$. Subtraction in $a-jq=i_jp-t_j$ gives $i_{j+1}=i_j-L$. For the last bound, observe that $0<vp=a-Jq+t_J<q+x<(L+1)p$.
+
+\paragraph{The case $D<0$.}
+By \eqref{start}, $a=pD+M-ux\le(-u-1)x$, so $u=-d$.
+Now $q\ge2p-d$ and $Jq\le a$. As in Yu's proof \cite[pp.~2--3]{Yu},
+\[
+ 2J^2p+Jx\le Jd(x+J)\le(x-2)(x+J).
+\]
+Hence $x(x-2)>2J^2p>4J^2x$ and $x\ge4J^2+4\ge8J$ by parity.
+Also $xq<Mp$ by \eqref{start} and $a\ge q>M$.
+Since $q\ge2p-d>2M+x$, we get $Mx+x^2<M^2$. This implies both
+$p^2<3M^2$ and $3x<2M$, so $12J<M$.
+
+We have $Ja<Jdx<x^2$ and $xa<(J+1)Mp\le2JMp$. Multiplying the first inequality by $a^2$ and squaring the second give
+\[
+ Ja^3 < 4J^2M^2p^2 < 12J^2M^4 < JM^5.
+\]
+Thus $a^3<M^5$ in this case.
+
+\paragraph{The case $D\ge0$.}
+We recall the step estimates in \cite[pp.~2--3]{Yu}. Write
+$c=D+1-i_0$, so that
+\[
+ t=(u+1)x-cp,\qquad D=LJ+v+c-1,\qquad p=(L+1)x+D.
+\]
+If $u>0$, the inequalities $0<t$ and $t+Ju<x$ give $u(x+J)<cp<(u+1)x$. Hence $c\ge1$ and
+$c(L+1)\le u$. Thus $p>(L+1)(x+J)$, whence $v+c\ge J+2$ and
+$u\ge c(L+1)\ge v+c$.
+
+If $u=-d$, use $t-Jd>0$ and $t<x$ to get
+$(d-1)(x+J)+J<(-c)p<dx$. Hence $-c\ge1$, $(-c)(L+1)\le d-1$
+and again $p>(L+1)(x+J)$. Here $L\ge v\ge J+2-c\ge J+3$.
+In both cases
+\begin{equation}\label{step}
+ D\ge(L+1)J+1,\qquad d\ge\max\{L+1,J+2\}.
+\end{equation}
+
+\newpage
+\section{Proof of Theorem~\ref{main}}
+
+Suppose $a^3\ge M^5$. Section 2 gives $D\ge0$. Put
+$b=L+1$, $r=J+1$ and $w=br$. Since $Lp\le M(L+1)$, we have
+\begin{equation}\label{box}
+ a<i_0p\le Lrp\le Mw,\qquad M^2<w^3 .
+\end{equation}
+By \eqref{gap} and \eqref{step},
+\[
+ M\ge (b-1)\bigl((r-1)\max\{b,r+1\}+2\bigr)+b(r-1)+1.
+\]
+
+If $b\le r$, this reads $M\ge(b-1)r^2+br$. Hence
+\[
+ 2M-w(b+r)\ge r(b-2)(r-b)\ge0,
+\]
+contradicting \eqref{box} since $b+r\ge2\sqrt w$.
+If $b\ge r+2$, we get $M\ge(r-1)b^2+2b-1$ and
+\[
+ 2M+2-w(b+r)\ge b(r-2)(b-r-2)\ge0.
+\]
+Here $w\ge b+r$ and $(b-r)^2\ge4$, so
+\[
+ 4M^2\ge \bigl(w(b+r)-2\bigr)^2
+ =4w^3+w\bigl(w(b-r)^2-4(b+r)\bigr)+4>4w^3,
+\]
+another contradiction.
+
+Thus $b=r+1$, or $L=r$. The lower bound for $M$ becomes
+$M\ge r^3+r^2+r$, proving \eqref{window}. If $d\ge r+2$, then
+$M\ge r^3+2r^2$, impossible since
+$(r^3+2r^2)^2-w^3=r^3(r^2+r-1)>0$.
+Hence $d=r+1$. The negative step would give $L\ge J+3$.
+So $u=r+1$, and $c(L+1)\le u$ gives $c=1$. Now $v+c\ge J+2$
+forces $v=r$. Substitution gives $D=r^2$ and \eqref{parameters}.
+
+It remains to prove \eqref{pol}. Since $M\ge rw+r$ and $w=r^2+r$,
+\[
+ M^2+Mw>(rw)^2+rw^2=w^3 .
+\]
+Set $y=a/M<w$. If $w^2>M$, then
+$y^3-My<y(w^2-M)<w(w^2-M)<M^2$.
+If $w^2\le M$, then $y^3-My<0$. This proves the polynomial bound,
+which also holds trivially when $a^3<M^5$. Finally $Y=M^{2/3}+\tfrac13 M^{1/3}$
+satisfies $Y^3-MY=M^2+M/27$.
+The function $z^3-Mz$ is increasing for $z\ge Y$, so $y<Y$.
+\hfill$\square$
+
+\paragraph{Finite check.}
+For $1\le k\le10\,000$ the \href{./checks/check_exception.py}{integer checker}
+sets $r=\lfloor\sqrt[3]M\rfloor$. Exactly $1\,143$ indices pass
+\eqref{window} with $r\ge2$. None have $r\mid M$.
+The \href{./Envelope.pdf}{second-order bound} extends this range through
+$k=10^8$ and holds for all sufficiently large $k$.
+
+The \href{./lean/Refinement.lean}{Lean proof} covers
+Theorem~\ref{main} and Corollary~\ref{cubeindex}.
+A \href{./lean/Parameters.lean}{separate proof} treats the converse.
+The finite checks were run outside Lean.
+
+\begin{thebibliography}{9}
+\bibitem{B} A.~Bhaskar,
+\href{./Iannucci.pdf}{Iannucci's conjecture on the excess of weird numbers},
+companion manuscript, 2026.
+\bibitem{Yu1} Y.~Yu,
+\href{https://doi.org/10.5281/zenodo.24706036}{An abundance bound for the infinitude problem for weird numbers of the form $2^kpq$ (OEIS A258882)}, 30 November 2026.
+\bibitem{Yu} Y.~Yu,
+\href{https://doi.org/10.5281/zenodo.24721868}{A quadratic excess bound for primitive
+weird numbers of the form $2^kpq$ (OEIS A258882)}, preprint, 1 December 2026.
+\end{thebibliography}
+
+\end{document}

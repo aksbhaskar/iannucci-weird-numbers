@@ -1,0 +1,15 @@
+k = 1 step candidates = 0 at or above the bound = 0
+k = 2 step candidates = 0 at or above the bound = 0
+k = 3 step candidates = 2 at or above the bound = 0
+k = 4 step candidates = 16 at or above the bound = 0
+k = 5 step candidates = 33 at or above the bound = 0
+k = 6 step candidates = 85 at or above the bound = 0
+k = 7 step candidates = 196 at or above the bound = 0
+k = 8 step candidates = 384 at or above the bound = 1
+k = 9 step candidates = 1066 at or above the bound = 0
+k = 10 step candidates = 2293 at or above the bound = 0
+k = 11 step candidates = 4837 at or above the bound = 0
+k = 12 step candidates = 11327 at or above the bound = 0
+k = 13 step candidates = 23801 at or above the bound = 0
+(k, p, q, a, signed norm) = [(8, 569, 4561, 26732, 0)]
+PASS. No excess exceeds the bound for k <= 13.

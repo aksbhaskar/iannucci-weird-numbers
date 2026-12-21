@@ -1,0 +1,259 @@
+Lean (version 4.29.0, x86_64-w64-windows-gnu, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+Weird SHA-256 5b596a9e3c0ca51aeb8f6193d92941c7c0619f92867405255a309d200b338ab1
+Compiling Weird.lean to a fresh output directory...
+'Iannucci.prime_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.no_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.no_neg_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.no_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.to_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.conjecture_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 20 axiom reports passed for Weird.
+Remainders SHA-256 c5886f65ac13af1d35cb90e8560d03c352ebd9130ce6c7ea1904c4f8f2c61541
+Compiling Remainders.lean to a fresh output directory...
+'Iannucci.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.sum_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.weird_of_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.avoid_of_test' depends on axioms: [propext, Quot.sound]
+'Iannucci.at_most' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 7 axiom reports passed for Remainders.
+Shortlist SHA-256 33b18668bc269c102a77ba767d67e51b9535d9351a63fea565ee482b47c23a35
+Compiling Shortlist.lean to a fresh output directory...
+'Iannucci.Gap.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.location' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.small_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.jzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.endpoint_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 11 axiom reports passed for Shortlist.
+Quotient SHA-256 34df0ddbfb245cbaec00b799c9e71677e4b849349d485dbc25c09dfd5ff73de3
+Compiling Quotient.lean to a fresh output directory...
+'Iannucci.Strip.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.negative_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.jsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.subquadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.subquadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 13 axiom reports passed for Quotient.
+Lucas SHA-256 682e3598b7c131c845563635123195ff6e3297a364aa12e4b88c783e0abadf2b
+Compiling Lucas.lean to a fresh output directory...
+'Iannucci.ladder_spec' depends on axioms: [propext, Quot.sound]
+'Iannucci.factor_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.cert166153499473416715567879539828720089' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.cert91343852333181432387729999813313045655457889831' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+All 5 axiom reports passed for Lucas.
+Example116 SHA-256 0c38ae44879b9682b3218170a7b141d177b252c419799d23323a397b80719aab
+Compiling Example116.lean to a fresh output directory...
+'Iannucci.by_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.example_116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.example_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.example_ratio' depends on axioms: [propext]
+All 4 axiom reports passed for Example116.
+Negative SHA-256 952f6b90747dc287991ced0cefa5b2195d24542c0d2a0d6b8a1f394dddfc246d
+Compiling Negative.lean to a fresh output directory...
+'Iannucci.negative_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.negative_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 2 axiom reports passed for Negative.
+Steps SHA-256 58490aadf926e58c1129170dcda48a8853323116ca94bfe698a23ed368e1b0d2
+Compiling Steps.lean to a fresh output directory...
+'Iannucci.Strip.positive_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.negative_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.nonnegative_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 3 axiom reports passed for Steps.
+Comparison SHA-256 2bdb1c24e06a09b29949da9e591cbddac62c08cbddc7ee79c7d014dc91a892b9
+Compiling Comparison.lean to a fresh output directory...
+'Iannucci.small_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.large_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.diagonal_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.diagonal_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.excess_from_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 5 axiom reports passed for Comparison.
+Power SHA-256 039ce550b7a1380323c78d3ef7acf9575efff0d1b1c9f979eaad6746fe80046e
+Compiling Power.lean to a fresh output directory...
+'Iannucci.power_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 1 axiom reports passed for Power.
+Refinement SHA-256 eb5f90ae5c72e4b99eb9b65892c022a1948da751a1bc9ff088fe4b52d917c07c
+Compiling Refinement.lean to a fresh output directory...
+'Iannucci.Exceptional.no_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Gap.refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.cube_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 6 axiom reports passed for Refinement.
+Parameters SHA-256 da8da37a6a328a3bb606fcccd262dbc2a51c45221192c54af4e597917af838bc
+Compiling Parameters.lean to a fresh output directory...
+'Iannucci.from_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 1 axiom reports passed for Parameters.
+ReadBack SHA-256 cfad4693ee951c72a454cdbba9f682e6fe143e737264b806b309da618afc8fa9
+Compiling ReadBack.lean to a fresh output directory...
+'Iannucci.excess_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.condition_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.large_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 3 axiom reports passed for ReadBack.
+Candidates SHA-256 1ab244b4f55803aa977f832a5808ab71da6c4995578cd1a366630664a8915adb
+Compiling Candidates.lean to a fresh output directory...
+'Iannucci.Exceptional.candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Candidate.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.odd_cancel_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Candidate.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Candidate.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Candidate.division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Candidate.not_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 7 axiom reports passed for Candidates.
+Spacing SHA-256 bb5358d30ef39d39b51775c4eb058ecd5de5aac7721aea9c209ba3b88fef4214
+Compiling Spacing.lean to a fresh output directory...
+'Iannucci.Spacing.determinant_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Spacing.determinant_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Spacing.quotient_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Spacing.factor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Spacing.determinant_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Spacing.three_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Spacing.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 7 axiom reports passed for Spacing.
+Planes SHA-256 27cdfc3b3fc118e7848dc23d9733b6cd96758f3c8010cd84f7da50986d07406e
+Compiling Planes.lean to a fresh output directory...
+'Iannucci.Failure.candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Failure.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Plane.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Plane.last_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Plane.no_three_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Plane.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Plane.residue_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Plane.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Failure.noncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.finite_of_plane_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 10 axiom reports passed for Planes.
+DigitTest SHA-256 4ac63a6ca0be81b472e246665b9fbe06621a00418d2df03d77f034948d9aedee
+Compiling DigitTest.lean to a fresh output directory...
+'Iannucci.digit_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.digit_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 2 axiom reports passed for DigitTest.
+Threshold SHA-256 1b77dcac2b7cf85fd4eb95926ddcc35eaa46bf3ac259139b0eacd46f61eb59e8
+Compiling Threshold.lean to a fresh output directory...
+'Iannucci.SecondOrder.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.SecondOrder.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.SecondOrder.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 3 axiom reports passed for Threshold.
+Near SHA-256 db302f483b7f674f405f9a4f57722d8471bbbc94c0c54d878ace2632dc90f287
+Compiling Near.lean to a fresh output directory...
+'Iannucci.Strip.negative_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.small_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.near_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 4 axiom reports passed for Near.
+Cube SHA-256 d9f86efd3b3c129aee58b40879a8e7deeb3ce6798596ae16e8767d8f8769bc45
+Compiling Cube.lean to a fresh output directory...
+'Iannucci.SecondOrder.cube_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.SecondOrder.cube_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.SecondOrder.cube_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.no_prime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Strip.cube_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.Weird.cube_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 6 axiom reports passed for Cube.
+Equality SHA-256 50cacdb8ea20b789e6162ae387003cc7bb67f83865ea4f28a81c16aeb1dec6d3
+Compiling Equality.lean to a fresh output directory...
+'Iannucci.equality_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.equality_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 2 axiom reports passed for Equality.
+ShiftedTest SHA-256 c63e038f9193bac85e3802b2b67c717f23350507261f388d12b83aa2f1fe6fff
+Compiling ShiftedTest.lean to a fresh output directory...
+'Iannucci.shifted_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.shifted_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 2 axiom reports passed for ShiftedTest.
+Extremizers SHA-256 b0e94564e043f0af76a6a6927f0dc749ac7d5d78eab9a879f31b8a07bfe0eab1
+Compiling Extremizers.lean to a fresh output directory...
+'Iannucci.envelope_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.envelope_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 2 axiom reports passed for Extremizers.
+Survivors SHA-256 1eee78c49bf34a76087cd508fd41fcf417bb42b2e5caab669290bbbcdf0e2777
+Compiling Survivors.lean to a fresh output directory...
+'Iannucci.SecondOrder.sign_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.SecondOrder.exclude_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Iannucci.SecondOrder.exclude_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 3 axiom reports passed for Survivors.
+Offsets SHA-256 9d839a090115c54a3ecb7725b01dcf44a3005293170fa4c35a559886c4801279
+Compiling Offsets.lean to a fresh output directory...
+'Iannucci.offset_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 1 axiom reports passed for Offsets.
+Replaying Weird
+replaying Weird
+Replaying Remainders
+replaying Remainders
+Replaying Shortlist
+replaying Shortlist
+Replaying Quotient
+replaying Quotient
+Replaying Lucas
+replaying Lucas
+Replaying Example116
+replaying Example116
+Replaying Negative
+replaying Negative
+Replaying Steps
+replaying Steps
+Replaying Comparison
+replaying Comparison
+Replaying Power
+replaying Power
+Replaying Refinement
+replaying Refinement
+Replaying Parameters
+replaying Parameters
+Replaying ReadBack
+replaying ReadBack
+Replaying Candidates
+replaying Candidates
+Replaying Spacing
+replaying Spacing
+Replaying Planes
+replaying Planes
+Replaying DigitTest
+replaying DigitTest
+Replaying Threshold
+replaying Threshold
+Replaying Near
+replaying Near
+Replaying Cube
+replaying Cube
+Replaying Equality
+replaying Equality
+Replaying ShiftedTest
+replaying ShiftedTest
+Replaying Extremizers
+replaying Extremizers
+Replaying Survivors
+replaying Survivors
+Replaying Offsets
+replaying Offsets
+PASS. All 25 modules compiled. All 130 axiom reports and all replays passed.

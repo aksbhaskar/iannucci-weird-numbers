@@ -1,0 +1,11 @@
+k  abundant_pairs_tested  weird_pairs  weird_with_a_at_least_q
+1 1 1 0
+2 3 1 0
+3 44 5 0
+4 81 3 0
+5 471 10 0
+6 1735 23 6
+7 8839 29 9
+8 18408 53 16
+Equalities through k=8: [(8, 569, 4561, 26732)]
+PASS. Checked all 125 weird pairs through k=8 and Example 4.1 at k=11.

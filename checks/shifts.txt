@@ -1,0 +1,14 @@
+Python 3.12.16 gmpy2 2.3.2 GMP 6.3.0 NumPy 2.3.5
+14 <= k <= 100000000 with n=k+1 not divisible by 3
+root 1 at 66666711 bits, SHA-256 (big endian): 986722f05fe4fde781953b39340d66acaf9034f0ac04433a398c50a236c9f5b6
+root 2 at 66666711 bits, SHA-256 (big endian): 4f4c980e5f1a4b1fb6c82e66a75d12d39238412b13b737e9e4cceae7db90609c
+Divisibility at (n,j,b) = (17, -1, 4)
+Divisibility at (n,j,b) = (28, 0, 0)
+Direct offset checks below n=123: 288
+Scanned class 1
+Scanned class 2
+Total (n,j) checked: 266666632
+Comparisons with direct high parts: 4096
+Screen survivors at n >= 123: 0
+All candidates (n,j,b): [(17, -1, 4), (28, 0, 0)]
+PASS. Both remaining cases are treated in lean/Survivors.lean.

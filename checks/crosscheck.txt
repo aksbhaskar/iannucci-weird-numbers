@@ -1,0 +1,10 @@
+Python 3.12.16 gmpy2 2.3.2 GMP 6.3.0
+Checking 14 <= k <= 100000000 at noncube indices
+gcc (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+root 1 at 66666703 bits, SHA-256 (big endian): e46a91449a1a429d4bb2ea5d0177c9a95ce8b99502d920ea622e088d93161159
+root 2 at 66666703 bits, SHA-256 (big endian): 5eaa98c47216fbcc5c64df1069091c08ca06902ff87750186c3fdae6fbe9cf1c
+Direct comparisons of 32-bit word pairs: 6602
+Total offset checks: 266666632
+Surviving offsets above n=99: [(19473284, 1), (19473287, 1), (78102806, -1), (93542894, -1)]
+Shifted divisors (n,j,b): [(17, -1, 4), (28, 0, 0)]
+PASS. The complete list agrees with the 40-bit computation.

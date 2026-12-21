@@ -1,0 +1,10 @@
+Python 3.12.16 gmpy2 2.3.2 GMP 6.3.0 NumPy 2.3.5
+Second calculation for 1 <= k <= 100000000
+root 1 at 66666707 fractional bits, SHA-256 (little endian): 7f22ca82e9bb34470b0d541060f0af2298178ce8b655df799e2d84b0e9922924
+root 2 at 66666707 fractional bits, SHA-256 (little endian): cf3daa09399a298923f00b96b380800832f762e7e668fe71e7982fc697bc927c
+Divisibility holds for n = 28 with bit lengths 10 and 8
+r = 645 and w = 154
+Finished n congruent to 1 modulo 3.
+Finished n congruent to 2 modulo 3.
+Screen survivors at n >= 96: []
+PASS. No exponent satisfies divisibility and r <= w <= 2r.
